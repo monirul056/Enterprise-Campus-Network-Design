@@ -81,7 +81,6 @@ The project testing covered the implemented network functions, including:
 - ACL operation.
 - End-to-end connectivity to the external server network.
 
-Screenshots and command outputs can be added to the `Screenshots/` directory as the documentation is expanded.
 
 ## Tools
 
@@ -110,7 +109,7 @@ The repository will be expanded with:
 - VLAN IP addressing and subnet details.
 - OSPF, HSRP, DHCP, NAT, and ACL configuration evidence.
 - Verification command outputs and testing screenshots.
-- The Cisco Packet Tracer project file (`.pkt`).
+  
 
 ## Project Status
 
